@@ -1,0 +1,21 @@
+{
+  "name": "content-automation",
+  "version": "1.0.0",
+  "description": "Adobe Firefly content generation with scheduled runs",
+  "main": "generate.js",
+  "scripts": {
+    "start": "node generate.js",
+    "schedule": "node scheduler.js",
+    "check": "node --check generate.js && node --check scheduler.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "dotenv": "^17.4.2",
+    "node-cron": "^4.5.0"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
