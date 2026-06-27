@@ -91,7 +91,7 @@ async function getToken() {
         grant_type: 'client_credentials',
         client_id: CLIENT_ID,
         client_secret: CLIENT_SECRET,
-        scope: 'openid,AdobeID,firefly_api',
+        scope: 'openid,AdobeID,session,additional_info,read_organizations,firefly_api,ff_apis',
       }),
     }
   );
